@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Second Brain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🧠 Second Brain</h1>
+    <p>Write your ideas. They stay here.</p>
+    <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+
+    <input 
+        type="text" 
+        id="ideaInput" 
+        placeholder="Type an idea..." 
+    />
+
+    <button onclick="saveIdea()">Save / Update Idea</button>
+
+    <br><br>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search ideas..." 
+        oninput="filterIdeas()"
+    />
+
+    <h2>Your Ideas</h2>
+    <ul id="ideaList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
